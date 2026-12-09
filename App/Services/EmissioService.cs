@@ -53,7 +53,7 @@ public class EmissioService(StreamingContext context) {
 
         stream.EnDirecte = false;
         stream.Espectadors = viewers;
-        stream.Canal.Seguidors = viewers / 10;
+        stream.Canal.Seguidors += viewers / 10;
 
         await context.SaveChangesAsync();
 
