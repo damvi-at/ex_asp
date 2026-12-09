@@ -36,7 +36,7 @@ builder.Services.ConfigureHttpJsonOptions(options =>
 
 // One per service
 builder.Services.AddScoped<CanalService>();
-// TODO add more
+builder.Services.AddScoped<EmissioService>();
 
 builder.Services.AddOpenApi();
 
